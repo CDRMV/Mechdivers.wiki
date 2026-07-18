@@ -16,7 +16,7 @@ The Second one adds an new Gamemode to the Game where Players can replay thier H
 ## Want to know More?
 <table align="center">
 <tr>
-<th align="center"><a href="Mechdivers"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/mechdivers.png" title="Mechdivers" /></a></th>
+<th align="center"><a href="Mechdivers"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/images/mods/mechdivers.png" title="Mechdivers" /></a></th>
 <tr>
 <th align="center"><a href="Mechdivers">Mechdivers</a></th>
 </table>
