@@ -377,7 +377,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKSA0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0100_icon.png" title="Tech 1 Flying Saucer" width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table>
 </td>
@@ -390,7 +390,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKSA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0200_icon.png" title="Tech 2 Flying Saucer" width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table>
 </td>
@@ -403,10 +403,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKSL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSL0300_icon.png" title="Tech 3 heavy Assault Walker" width="64px" /></a></td>
-        <td><a href="CSKSA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0300_icon.png" title="Tech 3 Flying Saucer"/></a></td>
-        <td><a href="CSKSA0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0301_icon.png" title="Tech 3 Type 2 Attack Drone"
- width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table>
 </td>
@@ -419,7 +416,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td></td>
+        <td>Coming soon</td>
     </tr>
 </table>
 </td>
