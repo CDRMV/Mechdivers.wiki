@@ -85,14 +85,14 @@ Coming soon
 
 ## Unit Databases
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
 <summary>Show UEF Units</summary>
 
 
 <br>Version 1 contains the following new UEF units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -105,7 +105,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -118,7 +118,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -131,7 +131,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -150,12 +150,12 @@ Coming soon
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
 <br>Version 1 contains the following new Aeon units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -168,7 +168,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -181,7 +181,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -195,7 +195,7 @@ Coming soon
 
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -211,12 +211,12 @@ Coming soon
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
 <details>
 <summary>Show Cybran Units</summary>
 <br>Version 1 contains the following new Cybran units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -229,7 +229,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -242,7 +242,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -255,7 +255,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -271,12 +271,12 @@ Coming soon
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_banner_icon.png" title="Seraphim" width="360px"/>
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/seraphim_banner_icon.png" title="Seraphim" width="360px"/>
 <details>
 <summary>Show Seraphim Units</summary>
 <br>Version 1 contains the following new Seraphim units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/seraphim_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -289,7 +289,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/seraphim_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -302,7 +302,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/seraphim_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -315,7 +315,7 @@ Coming soon
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/seraphim_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
