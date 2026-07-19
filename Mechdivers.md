@@ -451,6 +451,8 @@ Coming soon
         </tr>
     </table>
 </p>
+</details>
+<details>
 <summary>[Show] <code>ueb0301</code></summary>
 <p>
     <table>
