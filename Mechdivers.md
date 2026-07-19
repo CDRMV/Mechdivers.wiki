@@ -97,7 +97,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0102_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -110,7 +110,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0203_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -123,7 +123,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="UEBTB0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0303_icon.png" title="Tech 3 Advanced Multi Defense Turret" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -136,7 +136,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0400_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table
 </td>
@@ -160,7 +160,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKAA0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0100_icon.png" title="Tech 1 Flying Saucer" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -173,7 +173,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0200_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -186,7 +186,7 @@ Coming soon
 <td>
 <table>
 <tr>
-        <td><a href="CSKAA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0300_icon.png" title="Tech 3 Flying Saucer" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -200,7 +200,7 @@ Coming soon
 <td>
 <table>
 <tr>
-        <td><a href="CSKAA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table
 </td>
@@ -221,7 +221,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="URBCB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0102_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -234,7 +234,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="URBCB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -247,7 +247,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="URBCB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0300_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -260,7 +260,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
+        <td>Coming soon</td>
     </tr>
 </table>
 </td>
