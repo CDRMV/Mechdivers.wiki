@@ -174,8 +174,6 @@ Coming soon
 <table>
     <tr>
         <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0200_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
-        <td><a href="CSKAA0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0201_icon.png" title="Tech 2 Flying Saucer" width="64px" /></a></td>
-        <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -189,13 +187,6 @@ Coming soon
 <table>
 <tr>
         <td><a href="CSKAA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0300_icon.png" title="Tech 3 Flying Saucer" width="64px" /></a></td>
-        <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0300_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
-        <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0300_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0302_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0303_icon.png" title="Tech 3 Heavy Support Walker" width="64px" /></a></td>
-        <td><a href="CSKAS0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAS0300_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
-        <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0305_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
-        <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0304_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -210,11 +201,6 @@ Coming soon
 <table>
 <tr>
         <td><a href="CSKAA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
-        <td><a href="CSKAA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
-        <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0404_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
-        <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0400_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0401_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0402_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -249,13 +235,6 @@ Coming soon
 <table>
     <tr>
         <td><a href="URBCB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
-        <td><a href="CSKCL0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0201_icon.png" title="Tech 2 Shredder Drone" width="64px" /></a></td>
-        <td><a href="CSKCL0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0202_icon.png" title="Tech 2 Assault Bot" width="64px" /></a></td>
-        <td><a href="CSKCL0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0203_icon.png" title="Tech 2 Tank Bot" width="64px" /></a></td>
-        <td><a href="CSKCA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCA0200_icon.png" title="Tech 2 Advanced Gunship" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="CSKCS0220"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCS0220_icon.png" title="Tech 2 Mobile Naval Weapon Platform" width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -269,18 +248,6 @@ Coming soon
 <table>
     <tr>
         <td><a href="URBCB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0300_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
-        <td><a href="CSKCL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0300_icon.png" title="Tech 3 Armored Siege Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0301_icon.png" title="Tech 3 Cyber Worm" width="64px" /></a></td>
-        <td><a href="CSKCL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0302_icon.png" title="Tech 3 Combat Scout" width="64px" /></a></td>
-        <td><a href="CSKCL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0303_icon.png" title="Tech 3 Armored Support Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0304_icon.png" title="Tech 3 Heavy Sniper Tripod" width="64px" /></a></td>
-        <td><a href="CSKCL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0305_icon.png" title="Tech 3 Sniper Tripod" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="CSKCL0306"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0306_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
-        <td><a href="CSKCL0307"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0307_icon.png" title="Tech 3 Advanced Mobile Bomb" width="64px" /></a></td>
-        <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCA0300_icon.png" title="Tech 3 Advanced Gunship"
- width="64px" /></a></td>
     </tr>
 </table>
 </td>
@@ -294,12 +261,6 @@ Coming soon
 <table>
     <tr>
         <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
-        <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0401_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
-        <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0400_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0401_icon.png" title="Experimental Siege Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0402_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
-        <td><a href="CSKCL0403"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0403_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
-        <td><a href="CSKCL0405"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0405_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
     </tr>
 </table>
 </td>
