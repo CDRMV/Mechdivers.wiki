@@ -438,125 +438,16 @@ Coming soon
 ## Blueprint merges
 
 <details>
-<summary>[Show] <code>xrl0302</code></summary>
+<summary>[Show] <code>uel0106</code></summary>
 <p>
     <table>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>xrl0302</code></td>
+            <td><code>uel0106</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Categories</strong></td>
-            <td><code>OVERLAYDIRECTFIRE</code></td>
-        </tr>
-        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
-        <tr>
-            <td align="right"><strong>Abilities</strong></td>
-            <td>
-Suicide Weapon<br />Toggleable Automatic Detonation System --(Explodes automatically if enemy Units enter its Range.)</td>
-        </tr>
-        <tr><td align="center" colspan="2"></td></tr>
-        <tr><td align="center" colspan="2"><b>General</b></td></tr>
-        <tr>
-            <td align="right"><strong>Instant Death<br />On Self Destruct</strong></td>
-            <td><code>true</code></td>
-        </tr>
-        <tr><td align="center" colspan="2"><b>Order Overrides</b></td></tr>
-        <tr><td align="center" colspan="2"><b>RULEUTC Special<br />Toggle</b></td></tr>
-        <tr>
-            <td align="right"><strong>bitmap Id</strong></td>
-            <td>OverCharge</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>help Text</strong></td>
-            <td>Automatic Detonation System</td>
-        </tr>
-        <tr><td align="center" colspan="2"></td></tr>
-        <tr><td align="center" colspan="2"><b>Toggle Caps</b></td></tr>
-        <tr>
-            <td align="right"><strong>RULEUTC<br />Production Toggle</strong></td>
-            <td><code>false</code></td>
-        </tr>
-        <tr><td align="center" colspan="2"></td></tr>
-        <tr><td align="center" colspan="2"><b>Weapon 1</b></td></tr>
-        <tr>
-            <td align="right"><strong>Above Water<br />Targets Only</strong></td>
-            <td><code>true</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Collide<br />Friendly</strong></td>
-            <td><code>false</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage</strong></td>
-            <td>4500</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage Friendly</strong></td>
-            <td><code>true</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage Radius</strong></td>
-            <td>3</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage Type</strong></td>
-            <td>Normal</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Display Name</strong></td>
-            <td>Suicide</td>
-        </tr>
-        <tr><td align="center" colspan="2"><b>Fire Target<br />Layer Caps Table</b></td></tr>
-        <tr>
-            <td align="right"><strong>Air</strong></td>
-            <td>Land|Water|Seabed</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Land</strong></td>
-            <td>Land|Water|Seabed</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Water</strong></td>
-            <td>Land|Water|Seabed</td>
-        </tr>
-        <tr><td align="center" colspan="2"></td></tr>
-        <tr>
-            <td align="right"><strong>Firing<br />Tolerance</strong></td>
-            <td>100</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Label</strong></td>
-            <td>Suicide</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max Radius</strong></td>
-            <td>3</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Range Category</strong></td>
-            <td>UWRC_DirectFire</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Target Check<br />Interval</strong></td>
-            <td>999999</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Target<br />Priorities</strong></td>
-            <td>
-<code>SPECIALHIGHPRI</code><br /><code>MOBILE</code><br /><code>STRUCTURE DEFENSE</code><br /><code>SPECIALLOWPRI</code><br /><code>ALLUNITS</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Target Restrict<br />Disallow</strong></td>
-            <td>UNTARGETABLE</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Turreted</strong></td>
-            <td><code>false</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Weapon Category</strong></td>
-            <td>Kamikaze</td>
+            <td><code>BUILDBYAMMC</code></td>
         </tr>
     </table>
 </p>
