@@ -451,5 +451,18 @@ Coming soon
         </tr>
     </table>
 </p>
+<summary>[Show] <code>ueb0301</code></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb0301</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>BuildableCategory</strong></td>
+            <td><code>cskmdtl0300</code></td>
+        </tr>
+    </table>
+</p>
 </details>
 </brewwikimergeunits>
