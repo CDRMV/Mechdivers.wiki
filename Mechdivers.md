@@ -112,9 +112,6 @@ Coming soon
     <tr>
         <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0203_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
     </tr>
-    <tr>
-        <td><a href="CSKTL0204"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0204_icon.png" title="Tech 2 Mobile Tactical Missile Defense" width="64px" /></a></td>
-    </tr>
 </table
 </td>
     </tr>
@@ -127,15 +124,6 @@ Coming soon
 <table>
     <tr>
         <td><a href="UEBTB0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0303_icon.png" title="Tech 3 Advanced Multi Defense Turret" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="CSKTL0310"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0310_icon.png" title="Tech 3 Heavy Battle Tank" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="CSKTL0319"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0319_icon.png" title="Tech 3 Mobile AA Flak Artillery" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="CSKTA0311"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTA0311_icon.png" title="Tech 3 Groundattack Fighter" width="64px" /></a></td>
     </tr>
 </table
 </td>
