@@ -15,7 +15,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0205/CSKMDTL0205_unit.bp"><code>CSKMDTL0205</code></a></td>
+            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0207/CSKMDTL0207_unit.bp"><code>CSKMDTL0207</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
@@ -97,7 +97,12 @@ It is classified as a tech 1 attack truck unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Can carry other units">Transport</span>
+* <span title="Kamikaze Mode">Has access to the Kamikaze Mode</span><br>
+<span title="Kamikaze Mode">This allows the Truck to move Faster.</span><br>
+<span title="Kamikaze Mode">If he dies it causes an larger Explosion than usual.</span><br>
+<span title="Kamikaze Mode">The larger Explosion is caused by the integrated Fluid Canister.</span><br>
+<span title="Kamikaze Mode">If the Movespeed increases the Fluid becomes instable.</span><br>
+* <span title="Unman/Man">The Turret can be manned or unmanned with an Mech Marine.</span><br>
 
 ### Order capabilities
 The following orders can be issued to the unit:
