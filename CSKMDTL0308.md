@@ -15,7 +15,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0308/CSKMDTL0308_unit.bp"><code>CSKMDTL0310</code></a></td>
+            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0308/CSKMDTL0308_unit.bp"><code>CSKMDTL0308</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
@@ -73,8 +73,8 @@
     </tbody>
 </table>
 
-"T 120 Peacekeeper" is a UEF Amphibium land unit included in *Mechdivers*.
-It is classified as a tech 3 heavy breakthrough tank unit.
+"UD-250 Bastion MK X" is a UEF amphibious land unit included in *Mechdivers*.
+It is classified as a tech 3 heavy tankhunter unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
