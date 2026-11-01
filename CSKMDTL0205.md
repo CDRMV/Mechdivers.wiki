@@ -54,7 +54,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td> <span title="0.40 km, 0.25 mi">18 (400 m)</span></td>
+            <td> <span title="0.40 km, 0.25 mi">18</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
