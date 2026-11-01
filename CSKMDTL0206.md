@@ -15,7 +15,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0205/CSKMDTL0205_unit.bp"><code>CSKMDTL0205</code></a></td>
+            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0206/CSKMDTL0206_unit.bp"><code>CSKMDTL0206</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
@@ -23,12 +23,12 @@
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="Tech 1" /> 1</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/T2.png" title="Tech 1" /> 1</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -37,15 +37,15 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Population cost:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/tank.png" title="Unit" /> 1</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/tank.png" title="Unit" /> 1</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 500</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 500</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 70</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 70</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
@@ -67,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Transport capacity:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 1 (<a href="#transport-capacity">Details</a>)</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 1 (<a href="#transport-capacity">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -76,7 +76,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500<br /><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
         </tr>
     </tbody>
 </table>
@@ -102,17 +102,17 @@ Hover over abilities to see effect descriptions.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/ferry.png" title="Open/Close the Door + Create/Destroy Ferry Beacon" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/deploy.png" title="Load/Unload Mech Marines" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/production.png" title="Speed Booster" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/ferry.png" title="Open/Close the Door + Create/Destroy Ferry Beacon" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/deploy.png" title="Load/Unload Mech Marines" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/production.png" title="Speed Booster" /></td>
 </table>
 
 ### Weapons
