@@ -90,14 +90,6 @@ It is classified as a tech 2 heavy tank unit.
 4. – <a href="#weapons">Weapons</a>
 </details>
 
-### Abilities
-Hover over abilities to see effect descriptions.
-
-* <span title="Weapon Buff">Can give ally Land Units an temporary Rate of Fire Buff for their Weapons.</span><br>
-<span title="Weapon Buff">Duration of the Buff is 10 Seconds.</span><br>
-<span title="Weapon Buff">Amount of Buffs: 5.</span><br>
-<span title="Weapon Buff">Range: 5 (Can be seen if you hover over the Unit - Yellow Circle)</span>
-
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
