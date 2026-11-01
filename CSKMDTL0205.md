@@ -67,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Transport capacity:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 8 (<a href="#transport-capacity">Details</a>)</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 1 (<a href="#transport-capacity">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
