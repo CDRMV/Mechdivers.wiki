@@ -104,7 +104,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Tom Cat Machinegun (×1)</summary>
+<summary>Machinegun</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
@@ -118,7 +118,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>25 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>75 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -127,6 +127,40 @@ The following orders can be issued to the unit:
         <tr>
             <td align="right"><strong>Max range:</strong></td>
             <td> <span title="0.36 km, 0.22 mi">25</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>10°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+<summary>Machine Gatling Turret (×1)</summary>
+<p>
+    <table>
+        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFMachineGun01/TDFMachineGun01_proj.bp><code>TDFMachineGun01</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>105 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="0.36 km, 0.22 mi">35</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
