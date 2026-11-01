@@ -133,6 +133,7 @@ Coming soon
         <td><a href="CSKMDTL0310"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0310_icon.png" title="T 120 Peacekeeper Tech 3 Heavy Breakthrough Tank" width="64px" /></a></td>
         <td><a href="CSKMDTL0308"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0308_icon.png" title="UD-250 Bastion MK X Tech 3 Heavy Tankhunter" width="64px" /></a></td>
         <td><a href="CSKMDTL0313"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0313_icon.png" title="UD-310 Maelstorm MK V Tech 3 Heavy Combat Tank" width="64px" /></a></td>
+        <td><a href="CSKMDTL0300"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0300_icon.png" title="Boxer Tech 3 Armored Mech Marine Carrier (AMMC)" width="64px" /></a></td>
     </tr>
 </table
 </td>
