@@ -68,7 +68,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 1800<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 14000<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
         </tr>
     </tbody>
 </table>
@@ -114,7 +114,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>300 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>3500 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -122,7 +122,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">45</span></td>
+            <td> <span title="0.36 km, 0.22 mi">80</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -130,7 +130,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.65s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 0.05s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -150,7 +150,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>75 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>150 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -172,7 +172,7 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
-<summary>Machine Gatling Turret</summary>
+<summary>Chassis Machine Gun (2x)</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
@@ -186,7 +186,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>105 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>150 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -194,15 +194,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">35</span></td>
+            <td> <span title="0.36 km, 0.22 mi">25</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
-            <td>180°</td>
+            <td>15°</td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 1s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
