@@ -72,7 +72,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Weapons:</strong></td>
-            <td>8 (<a href="#weapons">Details</a>)</td>
+            <td>1 (<a href="#weapons">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
