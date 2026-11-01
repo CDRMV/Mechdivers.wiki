@@ -130,7 +130,8 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="CSKMDTL0310"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0310_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href="CSKMDTL0310"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0310_icon.png" title="T 120 Peacekeeper Tech 3 Heavy Breakthrough Tank" width="64px" /></a></td>
+        <td><a href="CSKMDTL0308"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0308_icon.png" title="UD-250 Bastion MK X Tech 3 Heavy Tankhunter" width="64px" /></a></td>
     </tr>
 </table
 </td>
