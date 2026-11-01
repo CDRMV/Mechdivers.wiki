@@ -138,7 +138,9 @@ The following orders can be issued to the unit:
         </tr>
     </table>
 </p>
-<summary>Machine Gatling Turret (×1)</summary>
+</details>
+<details>
+<summary>Machine Gatling Turret</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
