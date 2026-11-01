@@ -97,7 +97,7 @@ It is classified as a tech 1 attack truck unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Can carry other units">Transport</span>
+* <span title="Unman/Man">The Turret can be manned or unmanned with an Mech Marine.</span><br>
 
 ### Order capabilities
 The following orders can be issued to the unit:
