@@ -132,7 +132,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Tom Cat Machinegun (×1)</summary>
+<summary>Dual Gauss Cannon</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
@@ -142,11 +142,11 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Projectile:</strong></td>
-            <td><error: can't find projectile: /projectiles/TDFMachineGun01/TDFMachineGun01_proj.bp><code>TDFMachineGun01</code></td>
+            <td><error: can't find projectile: /projectiles/TDFGauss01/TDFGauss01_proj.bp><code>TDFGauss01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>35 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>250 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -154,7 +154,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">25</span></td>
+            <td> <span title="0.36 km, 0.22 mi">45</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -172,7 +172,7 @@ The following orders can be issued to the unit:
 <table align="center">
 <td width="1215px">Categories : 
 <a href="_categories.UEF">UEF</a> · 
-<a href="_categories.TECH1">TECH1</a> · 
+<a href="_categories.TECH2">TECH2</a> · 
 <a href="_categories.DIRECTFIRE">DIRECTFIRE</a> · 
 <a href="_categories.MOBILE">MOBILE</a></td>
 </table>
