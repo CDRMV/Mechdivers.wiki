@@ -105,12 +105,15 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/unload.png" title="Transport" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/ferry.png" title="Open/Close the Door + Create/Destroy Ferry Beacon" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/deploy.png" title="Load/Unload Mech Marines" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/production.png" title="Speed Booster" /></td>
 </table>
 
 ### Weapons
 <details>
-<summary>Hells Fury Riot Gun (×8)</summary>
+<summary>Tom Cat Machinegun (×1)</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
@@ -120,7 +123,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Projectile:</strong></td>
-            <td><error: can't find projectile: /projectiles/TDFRiot02/TDFRiot02_proj.bp><code>TDFRiot02</code></td>
+            <td><error: can't find projectile: /projectiles/TDFMachineGun01/TDFMachineGun01_proj.bp><code>TDFMachineGun01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
