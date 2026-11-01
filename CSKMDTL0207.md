@@ -81,8 +81,8 @@
     </tbody>
 </table>
 
-"Razer G-167" is a UEF land unit included in *Mechdivers*.
-It is classified as a tech 1 attack truck unit.
+"Firey M-13" is a UEF land unit included in *Mechdivers*.
+It is classified as a tech 2 flamethrower truck unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
