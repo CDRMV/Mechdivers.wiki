@@ -11,7 +11,7 @@
     <tbody>
         <tr>
             <td align="right"><strong>Source:</strong></td>
-            <td><a href="Commander Survival Kit Units">Commander Survival<br />Kit Units</a></td>
+            <td><a href="Mechdivers">Mechdivers</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
