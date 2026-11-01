@@ -61,10 +61,6 @@
             <td align="right"><strong>Motion type:</strong></td>
             <td><code>RULEUMT_Amphibious</code></td>
         </tr>
-        <tr>
-            <td align="right"><strong>Buildable layers:</strong></td>
-            <td>Land</td>
-        </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Weapons:</strong></td>
