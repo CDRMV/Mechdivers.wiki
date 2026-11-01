@@ -131,7 +131,7 @@ This unit has 8 small attach points, 2 medium attach points, and 1 large attach 
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>13.5 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>35 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -139,7 +139,7 @@ This unit has 8 small attach points, 2 medium attach points, and 1 large attach 
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">18 (360 m)</span></td>
+            <td> <span title="0.36 km, 0.22 mi">25</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -159,6 +159,5 @@ This unit has 8 small attach points, 2 medium attach points, and 1 large attach 
 <a href="_categories.UEF">UEF</a> · 
 <a href="_categories.TECH1">TECH1</a> · 
 <a href="_categories.DIRECTFIRE">DIRECTFIRE</a> · 
-<a href="_categories.TRANSPORTATION">TRANSPORTATION</a> · 
-<a href="_categories.STRUCTURE">STRUCTURE</a></td>
+<a href="_categories.MOBILE">MOBILE</a></td>
 </table>
