@@ -102,10 +102,11 @@ Hover over abilities to see effect descriptions.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
