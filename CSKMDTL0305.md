@@ -108,7 +108,6 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/production.png" title="Give Weapon Buff" /></td>
 </table>
 
 ### Weapons
