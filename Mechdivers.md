@@ -114,8 +114,8 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0206"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0206_icon.png" title="Coming Soon" width="64px" /></a></td>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0207"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0207_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0206"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0206_icon.png" title="Amigo SG-100 Tech 2 Supply Truck" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0207"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0207_icon.png" title="Firey-M13 Tech 2 Flamethrower Truck" width="64px" /></a></td>
     </tr>
 </table
 </td>
