@@ -1,4 +1,4 @@
-"Razer G-167": Tech 1 Assault Truck
+"Amigo SG-100": Tech 2 Supply Truck
 ----
 <table align="right">
     <thead>
