@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 1500</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -41,15 +41,15 @@
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 500</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 800</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 70</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 200</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>300</td>
+            <td>600</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -65,10 +65,6 @@
             <td align="right"><strong>Buildable layers:</strong></td>
             <td>Land</td>
         </tr>
-        <tr>
-            <td align="right"><strong>Transport capacity:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 1 (<a href="#transport-capacity">Details</a>)</td>
-        </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Weapons:</strong></td>
@@ -76,7 +72,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 1500<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
         </tr>
     </tbody>
 </table>
@@ -109,10 +105,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/guard.png" title="Guard" /></td>
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/ferry.png" title="Open/Close the Door + Create/Destroy Ferry Beacon" /></td>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/deploy.png" title="Load/Unload Mech Marines" /></td>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/production.png" title="Speed Booster" /></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/production.png" title="Give Weapon Buff" /></td>
 </table>
 
 ### Weapons
@@ -131,7 +124,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>35 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>25 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
