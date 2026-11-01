@@ -97,7 +97,8 @@ It is classified as a tech 3 armored mech marine carrier unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Transport">Can Transport 6 Mech Marines.</span><br>
+* <span title="Transport">Can Transport 10 Mech Marines.</span><br>
+* <span title="Unman/Man">The 2 Machine Gun Turrets will be manned/unmanned by Mech Marines.</span><br>
 
 ### Order capabilities
 The following orders can be issued to the unit:
