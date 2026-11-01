@@ -101,7 +101,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0205"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0205"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table
 </td>
