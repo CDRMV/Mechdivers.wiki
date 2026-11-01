@@ -156,7 +156,7 @@ The following orders can be issued to the unit:
 <table align="center">
 <td width="1215px">Categories : 
 <a href="_categories.UEF">UEF</a> · 
-<a href="_categories.TECH2">TECH2</a> · 
+<a href="_categories.TECH3">TECH3</a> · 
 <a href="_categories.DIRECTFIRE">DIRECTFIRE</a> · 
 <a href="_categories.MOBILE">MOBILE</a></td>
 </table>
