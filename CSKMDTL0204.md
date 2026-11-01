@@ -97,7 +97,7 @@
     </tbody>
 </table>
 
-"Beaver" is a UEF land unit included in *Mechdivers*.
+"Beaver" is a UEF amphibious land unit included in *Mechdivers*.
 It is classified as a tech 2 armored mech marine carrier unit.
 <p><error:buildable unit with no build description></p>
 
