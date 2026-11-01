@@ -128,7 +128,6 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/vision.png" title="Show/Hide Ferry Beacon" /></td>
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/ferry.png" title="Open/Close the Door + Create/Destroy Ferry Beacon" /></td>
 <td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/deploy.png" title="Load/Unload Mech Marines" /></td>
-<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/orders/production.png" title="Speed Booster" /></td>
 </table>
 
 ### Weapons
