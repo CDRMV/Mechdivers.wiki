@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0204_icon.png" title="Beaver unit icon" /><img align="right" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Razer G-167<br />Tech 1 Assault Truck
+                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0204_icon.png" title="Beaver unit icon" /><img align="right" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Beaver<br />Tech 2 Armored Mech Marine Carrier (AMMC)
             </th>
         </tr>
     </thead>
