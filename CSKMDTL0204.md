@@ -83,16 +83,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Transport capacity:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 1 (<a href="#transport-capacity">Details</a>)</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> 6 (<a href="#transport-capacity">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Weapons:</strong></td>
-            <td>1 (<a href="#weapons">Details</a>)</td>
+            <td>3 (<a href="#weapons">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
+            <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/health.png" title="Health" /> 2500<br /><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 0.9</td>
         </tr>
     </tbody>
 </table>
