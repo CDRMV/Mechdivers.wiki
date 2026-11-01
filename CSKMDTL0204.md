@@ -57,13 +57,25 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Radar radius:</strong></td>
+            <td> <span title="0.40 km, 0.25 mi">15</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Sonar radius:</strong></td>
+            <td> <span title="0.40 km, 0.25 mi">17</span></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td> <span title="0.40 km, 0.25 mi">18</span></td>
+            <td> <span title="0.40 km, 0.25 mi">30</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Water Vision radius:</strong></td>
+            <td> <span title="0.40 km, 0.25 mi">35</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Motion type:</strong></td>
-            <td><code>RULEUMT_Land</code></td>
+            <td><code>RULEUMT_AmphibiousFloating</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Buildable layers:</strong></td>
