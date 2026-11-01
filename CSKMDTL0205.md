@@ -15,7 +15,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><a href="https://github.com/CDRMV/Mechdivers.gitC:/Users/marvi/Documents/GitHub_Mod/Mechdivers/mods/Mechdivers/units/UEF/Structures/CSKMDTL0205/CSKMDTL0205_unit.bp"><code>CSKMDTL0205</code></a></td>
+            <td><a href="https://github.com/CDRMV/Mechdivers.gitC:/Users/marvi/Documents/GitHub_Mod/Mechdivers/mods/Mechdivers/units/UEF/CSKMDTL0205/CSKMDTL0205_unit.bp"><code>CSKMDTL0205</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
