@@ -77,8 +77,8 @@
     </tbody>
 </table>
 
-"T 080 DAD" is a UEF land unit included in *Mechdivers*.
-It is classified as a tech 2 heavy tank unit.
+"T 120 Peacekeeper" is a UEF Amphibium land unit included in *Mechdivers*.
+It is classified as a tech 3 heavy breakthrough tank unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
