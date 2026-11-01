@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 12000</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 500</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -41,11 +41,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 2100</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 500</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 240</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 70</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
