@@ -130,7 +130,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
-            <td>10°</td>
+            <td>180°</td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
