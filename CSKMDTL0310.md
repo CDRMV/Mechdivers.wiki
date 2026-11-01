@@ -73,7 +73,7 @@
     </tbody>
 </table>
 
-"T 120 Peacekeeper" is a UEF Amphibium land unit included in *Mechdivers*.
+"T 120 Peacekeeper" is a UEF amphibious land unit included in *Mechdivers*.
 It is classified as a tech 3 heavy breakthrough tank unit.
 <p><error:buildable unit with no build description></p>
 
