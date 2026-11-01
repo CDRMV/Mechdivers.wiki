@@ -170,7 +170,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 1s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
