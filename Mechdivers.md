@@ -40,6 +40,10 @@
             <td>Coming soon</td>
         </tr>
         <tr>
+            <td align="right"><strong>Terminids:</strong></td>
+            <td>0</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Seraphim:</strong></td>
             <td>0</td>
         </tr>
