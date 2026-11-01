@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0305_icon.png" title="Razer G-167 unit icon" /><img align="right" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/strategicicons/icon_land1_shield_rest.png" title="icon_structure1_directfire" />Amigo SG-100<br />Tech 2 Supply Truck
+                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0305_icon.png" title="T 080 DAD unit icon" /><img align="right" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/strategicicons/icon_land1_shield_rest.png" title="icon_structure1_directfire" />T 080 DAD<br />Tech 2 Heavy Tank
             </th>
         </tr>
     </thead>
