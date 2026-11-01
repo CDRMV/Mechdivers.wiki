@@ -108,9 +108,6 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/unload.png" title="Transport" /></td>
 </table>
 
-### Transport capacity
-This unit has 8 small attach points, 2 medium attach points, and 1 large attach point. Using an attach point costs a number of docking slots. Specifically 1 for small, 2 for medium, and 4 for large. With all medium bones occupied 4 small attach points would be free still.
-
 ### Weapons
 <details>
 <summary>Hells Fury Riot Gun (×8)</summary>
