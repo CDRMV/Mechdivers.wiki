@@ -100,7 +100,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Gatling Gun (2x)</summary>
+<summary>Dual Gatling Gun</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
