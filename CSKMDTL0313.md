@@ -100,43 +100,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Heavy Gauss Cannon</summary>
-<p>
-    <table>
-        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
-        <tr>
-            <td align="right"><strong>Target type:</strong></td>
-            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Projectile:</strong></td>
-            <td><error: can't find projectile: /projectiles/TIFArtillery01/TIFArtillery01_proj.bp><code>TIFArtillery01</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>2500 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">90</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing arc:</strong></td>
-            <td>15°</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.2s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
-        </tr>
-    </table>
-</p>
-</details>
-<details>
-<summary>Machinegun</summary>
+<summary>Gatling Gun (2x)</summary>
 <p>
     <table>
         <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
@@ -150,7 +114,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>75 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+            <td>125 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -158,7 +122,55 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">35</span></td>
+            <td> <span title="0.36 km, 0.22 mi">45</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min range:</strong></td>
+            <td> <span title="0.36 km, 0.22 mi">7</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>15°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Mahlstorm Tactical Missilelauncher (2x)</summary>
+<p>
+    <table>
+        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /mods/Mechdivers/projectiles/TIFMahlstormTacticalMissile/TIFMahlstormTacticalMissile_proj.bp.bp><code>TIFMahlstormTacticalMissile</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>350 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="0.36 km, 0.22 mi">100</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min range:</strong></td>
+            <td> <span title="0.36 km, 0.22 mi">5</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Missiles:</strong></td>
+            <td>10 (2x)</td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -166,7 +178,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 0.03s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
