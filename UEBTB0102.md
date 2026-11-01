@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Bunker MK I unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_structure1_directfire_rest.png" title="icon_structure1_directfire" />Bunker MK I<br />Tech 1 Light Vehicle Bunker
+                <img align="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Razer G-167 unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_structure1_directfire_rest.png" title="icon_structure1_directfire" />Razer G-167<br />Tech 1 Assault Truck
             </th>
         </tr>
     </thead>
