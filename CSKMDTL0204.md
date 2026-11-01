@@ -113,7 +113,7 @@ It is classified as a tech 2 armored mech marine carrier unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Unman/Man">The Turret can be manned or unmanned with an Mech Marine.</span><br>
+* <span title="Transport">Can Transport 6 Mech Marines.</span><br>
 
 ### Order capabilities
 The following orders can be issued to the unit:
