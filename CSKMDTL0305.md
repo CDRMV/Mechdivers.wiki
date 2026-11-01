@@ -15,7 +15,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0305/CSKMDTL0305_unit.bp"><code>CSKMDTL0206</code></a></td>
+            <td><a href="https://github.com/CDRMV/Mechdivers/blob/main/Mods/Mechdivers/units/UEF/CSKMDTL0305/CSKMDTL0305_unit.bp"><code>CSKMDTL0305</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
