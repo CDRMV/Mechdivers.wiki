@@ -104,6 +104,42 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
+<summary>Gauss Cannon</summary>
+<p>
+    <table>
+        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFGauss01/TDFGauss01_proj.bp><code>TDFGauss01</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>300 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="0.36 km, 0.22 mi">45</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>10°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.65s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
 <summary>Machinegun</summary>
 <p>
     <table>
