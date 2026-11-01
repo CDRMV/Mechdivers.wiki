@@ -126,10 +126,6 @@ This unit has 8 small attach points, 2 medium attach points, and 1 large attach 
             <td><error: can't find projectile: /projectiles/TDFRiot02/TDFRiot02_proj.bp><code>TDFRiot02</code></td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>45 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>35 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
@@ -143,11 +139,11 @@ This unit has 8 small attach points, 2 medium attach points, and 1 large attach 
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
-            <td>100°</td>
+            <td>180°</td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
