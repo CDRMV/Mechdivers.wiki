@@ -81,8 +81,8 @@
     </tbody>
 </table>
 
-"Bunker MK I" is a UEF structure unit included in *Commander Survival Kit Units*.
-It is classified as a tech 1 light vehicle bunker unit.
+"Razer G-167" is a UEF land unit included in *Mechdivers*.
+It is classified as a tech 1 attack truck unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
