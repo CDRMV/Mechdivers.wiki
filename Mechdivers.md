@@ -277,7 +277,6 @@ Coming soon
     </tr>
 </table>
 </details>
-<br>
 ---------------------------------------------------------------  
 
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminide_banner_icon.png" title="Terminids" width="360px"/>
