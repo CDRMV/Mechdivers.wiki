@@ -89,11 +89,6 @@ Coming soon
 
 ## Unit Databases
 
-<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminide_banner_icon.png" title="Terminids" width="360px"/>
-<details>
-<summary>Show Terminids Units</summary>
-</details>
-
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
 <summary>Show UEF Units</summary>
@@ -281,6 +276,11 @@ Coming soon
 </td>
     </tr>
 </table>
+</details>
+
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminide_banner_icon.png" title="Terminids" width="360px"/>
+<details>
+<summary>Show Terminids Units</summary>
 </details>
 
 ---------------------------------------------------------------  
