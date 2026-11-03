@@ -92,6 +92,7 @@ Coming soon
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminide_banner_icon.png" title="Terminids" width="360px"/>
 <details>
 <summary>Show Terminids Units</summary>
+</details>
 
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
