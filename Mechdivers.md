@@ -101,6 +101,7 @@ Coming soon
 <td>
 <table>
     <tr>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/UEBMD00100"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00100_icon.png" title="Landing Pad" width="64px" /></a></td>
         <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0205"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Razer G-167 Tech 1 Assault Truck" width="64px" /></a></td>
     </tr>
 </table
