@@ -155,7 +155,7 @@ The following orders can be issued to the unit:
 
 ### Screenshot Gallery
 <table>
-<td></td>
+<td><img float="left" src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon"/></td>
 </table>
 
 <table align="center">
