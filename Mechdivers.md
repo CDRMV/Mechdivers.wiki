@@ -143,6 +143,7 @@ Coming soon
         <td><a href="CSKMDTA0301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0301_icon.png" title="Hercules Tech 3 Vehicle Transport Gunship" width="64px" /></a>
         <td><a href="CSKMDTA0302"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0302_icon.png" title="Eagle Tech 3 Groundattack Fighter" width="64px" /></a></td>
         <td><a href="CSKMDTA0303"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0303_icon.png" title="Phobos Tech 3 Heavy  Bomber" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTA0400"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0400_icon.png" title="Liberty Class Tech 3 Super Destroyer" width="64px" /></a></td>
 </tr>
 <tr>
 <td><a href="CSKMDTL0310"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0310_icon.png" title="T 120 Peacekeeper Tech 3 Heavy Breakthrough Tank" width="64px" /></a></td>
