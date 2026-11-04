@@ -153,6 +153,10 @@ The following orders can be issued to the unit:
 </p>
 </details>
 
+### Screenshot Gallery
+<table>
+<td></td>
+</table>
 
 <table align="center">
 <td width="1215px">Categories : 
