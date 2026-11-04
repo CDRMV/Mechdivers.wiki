@@ -215,7 +215,6 @@ Coming soon
     </tr>
 </table>
 </details>
-
 ---------------------------------------------------------------  
 <br>
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
