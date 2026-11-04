@@ -156,10 +156,8 @@ Coming soon
     </tr>
 </table>
 </details>
-
 ---------------------------------------------------------------  
 <br>
-
 <img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
