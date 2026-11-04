@@ -162,7 +162,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td>Coming soon</td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/UEBMD00400"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00400_icon.png" title="Kilauea Experimental ICBM Launcher" width="64px" /></a></td>
     </tr>
 </table
 </td>
