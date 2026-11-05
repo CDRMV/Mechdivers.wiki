@@ -184,12 +184,12 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0100_icon.png" title="Warp Ship" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0201_icon.png" title="Gazer Laser Beam Defense" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0202_icon.png" title="Lightning Spire Tesla Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0100_icon.png" title="Warp Ship" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0201_icon.png" title="Gazer Laser Beam Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0202_icon.png" title="Lightning Spire Tesla Defense" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKMDAL0100_icon" title="Voteless Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0100_icon" title="Voteless Melee Android" width="64px" /></a></td>
     </tr>
 </table
 </td>
