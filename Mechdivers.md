@@ -233,6 +233,13 @@ Coming soon
 <tr>
         <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
+<tr>
+       <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0303_icon.png" title="Stringray Groundattack Fighter" width="64px" /></a></td>
+       <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0306_icon.png" title="Leviathan Super Heavy Air Ship" width="64px" /></a></td>
+    </tr>
+<tr>
+       <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0306_icon.png" title="Harvester Super Heavy Tripod" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
