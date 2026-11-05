@@ -185,6 +185,7 @@ Coming soon
 <table>
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0100_icon.png" title="Warp Ship" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0201_icon.png" title="Gazer Laser Beam Defense" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0202_icon.png" title="Lightning Spire Tesla Defense" width="64px" /></a></td>
     </tr>
