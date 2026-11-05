@@ -233,7 +233,7 @@ Coming soon
 <td>
 <table>
 <tr>
-        <td>Coming soon</td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0400_icon.png" title="Exospire Weather manipulator" width="64px" /></a></td>
     </tr>
 </table
 </td>
