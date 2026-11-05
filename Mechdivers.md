@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Terminids:</strong></td>
-            <td>Coming soon</td>
+            <td>32</td>
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
