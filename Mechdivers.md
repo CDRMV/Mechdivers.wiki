@@ -243,7 +243,10 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBMD0103_icon.png" title="Advanced Light Bot Factory" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0103_icon.png" title="Advanced Light Bot Factory" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD00100_icon.png" title="Landing Pad" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0105_icon.png" title="Light Fusion MG Emplacement" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0105_icon.png" title="R-1 Contact Mine" width="64px" /></a></td>
     </tr>
 </table>
 </td>
