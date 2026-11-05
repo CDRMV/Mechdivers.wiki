@@ -325,6 +325,10 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0302_icon.png" title="Smilodon Anti Air Quad Autocannon" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0304_icon.png" title="HX-65 Zetan Heavy Anti Orbital Cannon" width="64px" /></a></td>
     </tr>
+    </tr>
+<tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
