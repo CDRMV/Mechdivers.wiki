@@ -327,6 +327,11 @@ Coming soon
     </tr>
     </tr>
 <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCA0300_icon.png" title="Predator Assault Drone" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCA0301_icon.png" title="Megacirus Air Transport Drone" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCA0400_icon.png" title="Eradica Class Fleet Destroyer" width="64px" /></a></td>
+    </tr>
+<tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
     </tr>
 </table>
