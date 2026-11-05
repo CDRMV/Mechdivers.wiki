@@ -102,7 +102,7 @@ Coming soon
 <table>
     <tr>
         <td><a href="https://github.com/CDRMV/Mechdivers/wiki/UEBMD00100"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00100_icon.png" title="Landing Pad" width="64px" /></a></td></tr>
-        <tr><td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0205"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Razer G-167 Tech 1 Assault Truck" width="64px" /></a></td>
+        <tr><td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0205"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0205_icon.png" title="Razer G-167 Assault Truck" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -115,13 +115,13 @@ Coming soon
 <td>
 <table>
     <tr>        
-<td><a href="UEBMD00203"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00203_icon.png" title="Tech 2 Modular Mech Factory" width="64px" /></a>
-        <td><a href="UEBMD00204"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00204_icon.png" title="Tech 2 Modular Mech Workshop" width="64px" /></a></tr> 
-         <tr><td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0206"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0206_icon.png" title="Amigo SG-100 Tech 2 Supply Truck" width="64px" /></a></td>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0207"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0207_icon.png" title="Firey-M13 Tech 2 Flamethrower Truck" width="64px" /></a></td>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0204"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0204_icon.png" title="Beaver Tech 2 Armored Mech Marine Carrier (AMMC)" width="64px" /></a></td>
-        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0305"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0305_icon.png" title="T 080 DAD Tech 2 Heavy Tank" width="64px" /></a></td>
-<td><a href="CSKMDTL0303c"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0303c_icon.png" title="Tech 2 Modular Mech" width="64px" /></a></td>
+<td><a href="UEBMD00203"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00203_icon.png" title="Modular Mech Factory" width="64px" /></a>
+        <td><a href="UEBMD00204"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00204_icon.png" title="Modular Mech Workshop" width="64px" /></a></tr> 
+         <tr><td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0206"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0206_icon.png" title="Amigo SG-100 Supply Truck" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0207"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0207_icon.png" title="Firey-M13 Flamethrower Truck" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0204"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0204_icon.png" title="Beaver Armored Mech Marine Carrier (AMMC)" width="64px" /></a></td>
+        <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTL0305"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0305_icon.png" title="T 080 DAD Heavy Tank" width="64px" /></a></td>
+<td><a href="CSKMDTL0303c"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTL0303c_icon.png" title="Modular Mech" width="64px" /></a></td>
     </tr>
 </table
 </td>
@@ -134,15 +134,15 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00301_icon.png" title="Deimos Tech 3 Heavy Mortar" width="64px" /></a>
-        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00302_icon.png" title="Deimos Supply Tech 3 Ammunition Storage" width="64px" /></a>
-        <td><a href="UEBMD00300"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00300_icon.png" title="Slatter Tech 3 Heavy Anti-Air SAM Launcher" width="64px" /></a>
-        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00303_icon.png" title="OC-130 Dora Tech 3 Anti Orbital Cannon" width="64px" /></a></td>
+        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00301_icon.png" title="Deimos Heavy Mortar" width="64px" /></a>
+        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00302_icon.png" title="Deimos Supply Ammunition Storage" width="64px" /></a>
+        <td><a href="UEBMD00300"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00300_icon.png" title="Slatter Heavy Anti-Air SAM Launcher" width="64px" /></a>
+        <td><a href="UEBMD00301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UEBMD00303_icon.png" title="OC-130 Dora Anti Orbital Cannon" width="64px" /></a></td>
 </tr>
-        <td><a href="CSKMDTA0300"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0300_icon.png" title="Pelican Tech 3 Mech Marine Transport Gunship" width="64px" /></a>
-        <td><a href="CSKMDTA0301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0301_icon.png" title="Hercules Tech 3 Vehicle Transport Gunship" width="64px" /></a>
-        <td><a href="CSKMDTA0302"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0302_icon.png" title="Eagle Tech 3 Groundattack Fighter" width="64px" /></a></td>
-        <td><a href="CSKMDTA0303"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0303_icon.png" title="Phobos Tech 3 Heavy  Bomber" width="64px" /></a></td>
+        <td><a href="CSKMDTA0300"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0300_icon.png" title="Pelican Mech Marine Transport Gunship" width="64px" /></a>
+        <td><a href="CSKMDTA0301"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0301_icon.png" title="Hercules  Vehicle Transport Gunship" width="64px" /></a>
+        <td><a href="CSKMDTA0302"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0302_icon.png" title="Eagle Groundattack Fighter" width="64px" /></a></td>
+        <td><a href="CSKMDTA0303"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0303_icon.png" title="Phobos Heavy  Bomber" width="64px" /></a></td>
         <td><a href="https://github.com/CDRMV/Mechdivers/wiki/CSKMDTA0400"><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDTA0400_icon.png" title="Liberty Class Tech 3 Super Destroyer" width="64px" /></a></td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBMD0103_icon.png" title="Advanced Light Bot Factory" width="64px" /></a></td>
     </tr>
 </table>
 </td>
