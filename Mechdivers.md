@@ -368,6 +368,7 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0101_icon.png" title="Small Bug Hole (Land Factory)" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0102_icon.png" title="Shrieker Nest (Air Factory)" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0103_icon.png" title="Sea Scorpion Nest (Naval Factory)" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0100_icon.png" title="Egg" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb1103_icon.png" title="Mass Extractor" width="64px" /></a></td>
