@@ -375,6 +375,13 @@ Coming soon
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0001_icon.png" title="Mine" width="64px" /></a></td>
     </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0101_icon.png" title="Wyonsk Air Scout/Interceptor Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0105_icon.png" title="Muraylisk Gunship Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0103_icon.png" title="Gyrikk Bomber Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0102_icon.png" title="Shrieker Groundattack Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0102_icon.png" title="Aralisk Transport Bug" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
