@@ -45,7 +45,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
-            <td>0</td>
+            <td>Coming soon</td>
         </tr>
         <tr>
             <td align="right"><strong>Nomads:</strong></td>
