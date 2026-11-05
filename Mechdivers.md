@@ -391,6 +391,11 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0102_icon.png" title="Scavenger Light Melee Scout Bug" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0107_icon.png" title="Acid Spewer Assault Bug" width="64px" /></a></td>
     </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tes0100_icon.png" title="Nepomorpha Water Bug/Sea Engineer" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tes0103_icon.png" title="Eurypterida Thanea Sea Scorpion" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tes0203_icon.png" title="Eurypterida Subinea Underwater Sea Scorpion" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
