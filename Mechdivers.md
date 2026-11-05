@@ -262,7 +262,12 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0104_icon.png" title="Advanced Heavy Factory" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0203_icon.png" title="Cyborg Cloning Facility" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0102_icon.png" title="Assault Dronestation" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0106_icon.png" title="Dual Fusion Cannon Emplacement" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0100_icon.png" title="Scanner Detector Tower" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0101_icon.png" title="Tactical Jammer" width="64px" /></a></td>
     </tr>
 </table>
 </td>
