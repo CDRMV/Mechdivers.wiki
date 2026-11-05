@@ -271,8 +271,8 @@ Coming soon
     </tr>
 <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0200_icon.png" title="Hunter II Medium Assault Bot (Scout Strider)" width="64px" /></a>
-td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0201_icon.png" title="Devastator Advanced Assault Bot" width="64px" /></a>
-td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0206_icon.png" title="Berserker Advanced Melee Bot" width="64px" /></a>
+</td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0201_icon.png" title="Devastator Advanced Assault Bot" width="64px" /></a>
+</td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0206_icon.png" title="Berserker Advanced Melee Bot" width="64px" /></a>
 </td>
     </tr>
 </table>
