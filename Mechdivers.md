@@ -248,6 +248,9 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0105_icon.png" title="Light Fusion MG Emplacement" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD001_icon.png" title="R-1 Contact Mine" width="64px" /></a></td>
     </tr>
+<tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0100_icon.png" title="Trooper" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
