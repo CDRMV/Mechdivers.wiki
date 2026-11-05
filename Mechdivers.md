@@ -349,11 +349,12 @@ Coming soon
 </details>
 ---------------------------------------------------------------  
 <br>
-<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminide_banner_icon.png" title="Terminids" width="360px"/>
+<img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminids_banner_icon.png" title="Terminids" width="360px"/>
 <details>
 <summary>Show Terminids Units</summary>
 <br>Version 1 contains the following Terminids units:
 <table>
+<tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminids_com_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0001_icon.png" title="Queen (Armored Command Unit)" width="64px" /></a></td>
     </tr>
