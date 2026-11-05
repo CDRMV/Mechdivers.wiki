@@ -301,7 +301,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td>Coming soon</td>
+<td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="Tech 1" width="280px"/></td>
     </tr>
 </table>
 </td>
