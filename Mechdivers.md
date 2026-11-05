@@ -189,7 +189,7 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0202_icon.png" title="Lightning Spire Tesla Defense" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0100_icon" title="Voteless Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0100_icon.png" title="Voteless Melee Android" width="64px" /></a></td>
     </tr>
 </table
 </td>
