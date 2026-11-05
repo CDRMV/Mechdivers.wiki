@@ -319,7 +319,10 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0300_icon.png" title="Kratos Heavy Point Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0202_icon.png" title="Zeta Rapid Fire Autocannon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0303_icon.png" title="Pyros Mortar" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/URBMD0302_icon.png" title="Smilodon Anti Air Quad Autocannon" width="64px" /></a></td>
     </tr>
 </table>
 </td>
