@@ -337,6 +337,10 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0302_icon.png" title="Shredder Heavy Quad Autocannon Tank" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0304_icon.png" title="Mawler Heavy Autocannon Tank" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0301_icon.png" title="Barrager Mobile Missile Battery" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0307_icon.png" title="Hulk Scorcher Heavy Ambush Bot" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0306_icon.png" title="Hulk Bruiser Heavy Assault Bot" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0305_icon.png" title="Hunter III Medium Assault Bot (Advanced Scout Strider)" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0308_icon.png" title="Hulk Obliterator Heavy Siege Bot" width="64px" /></a></td>
     </tr>
 </table>
 </td>
