@@ -185,7 +185,7 @@ Coming soon
 <table>
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0100_icon.png" title="Warp Ship" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0101_icon.png" title="Wall Emplacement" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0101_icon.png" title="Wall Emplacement" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0201_icon.png" title="Gazer Laser Beam Defense" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0202_icon.png" title="Lightning Spire Tesla Defense" width="64px" /></a></td>
     </tr>
@@ -203,7 +203,7 @@ Coming soon
 <td>
 <table>
     <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0200_icon.png" title="Warp Gateway" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0200_icon.png" title="Warp Gateway" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0205_icon.png" title="Overship Communication Relay" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0203_icon.png" title="Cognitive Disrupter Tactical Jammer" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0204_icon.png" title="Monolith" width="64px" /></a></td>
@@ -231,7 +231,7 @@ Coming soon
 <td>
 <table>
 <tr>
-        <td><a href=""><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABMD0303_icon.png" title="Gazer Spire Heavy Anti Orbital Cannon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0303_icon.png" title="Gazer Spire Heavy Anti Orbital Cannon" width="64px" /></a></td>
     </tr>
 <tr>
        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0303_icon.png" title="Stringray Groundattack Fighter" width="64px" /></a></td>
