@@ -354,6 +354,11 @@ Coming soon
 <summary>Show Terminids Units</summary>
 <br>Version 1 contains the following Terminids units:
 <table>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0001_icon.png" title="Queen (Armored Command Unit)" width="64px" /></a></td>
+    </tr>
+</table>
+<table>
 <tr> <td><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/terminids_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
@@ -392,7 +397,6 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0107_icon.png" title="Aralisk Transport Bug" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0001_icon.png" title="Queen (Armored Command Unit)" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0105_icon.png" title="Queen Baby Engineer" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0101_icon.png" title="Acid Spitter Light Assault Bug" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0106_icon.png" title="Pouncer Light Jump Bug" width="64px" /></a></td>
