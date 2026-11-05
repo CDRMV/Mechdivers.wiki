@@ -208,6 +208,19 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0203_icon.png" title="Cognitive Disrupter Tactical Jammer" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/UABMD0204_icon.png" title="Monolith" width="64px" /></a></td>
     </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0200_icon.png" title="Watcher Scout Drone" width="64px" /></a></td>   
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0201_icon.png" title="Obtruder Assault Drone" width="64px" /></a></td>   
+</tr>
+ <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0205_icon.png" title="Neomob Heavy Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0206_icon.png" title="Crusher Advanced Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0203_icon.png" title="Elevated Overseer Advanced Jetpack Bot" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0207_icon.png" title="Wretch Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0207_icon.png" title="Wretch Melee Android" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0202_icon.png" title="Overseer Advanced Assault Bot" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0204_icon.png" title="Crescent Overseer Advanced Artillery Bot" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
