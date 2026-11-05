@@ -361,6 +361,20 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb1102_icon.png" title="Hydrocarbon Powerplant" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb1105_icon.png" title="Energy Storage" width="64px" /></a></td>
     </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb2101_icon.png" title="Sacira Point Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb2104_icon.png" title="Zyena Multifunctional Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb2104b_icon.png" title="Reyena Sea Multifunctional Defense" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb2109_icon.png" title="Wenok Compressed Bubble Launcher" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb5101_icon.png" title="Wall Emplacement" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb3101_icon.png" title="Radar" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb3102_icon.png" title="Sonar" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/teb0001_icon.png" title="Mine" width="64px" /></a></td>
+    </tr>
 </table>
 </td>
     </tr>
