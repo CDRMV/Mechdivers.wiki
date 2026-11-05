@@ -344,8 +344,8 @@ Coming soon
     </tr>
     <tr>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0320_icon.png" title="Omega Engine Heavy Shotgun Tank Bot" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0314_icon.png" title="CX-300 Factory Strider" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0319_icon.png" title="Vox Engine Heavy Tank Bot" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0314_icon.png" title="CX-300 Factory Strider" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0313_icon.png" title="Hunter IV Heavy Siege Bot (War Strider)" width="64px" /></a></td>
     </tr>
 </table>
