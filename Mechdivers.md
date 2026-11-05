@@ -332,7 +332,11 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCA0400_icon.png" title="Eradica Class Fleet Destroyer" width="64px" /></a></td>
     </tr>
 <tr>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Coming Soon" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0300_icon.png" title="Annihilator Heavy Tank" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0303_icon.png" title="Breaker Heavy Mortar Tank" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0302_icon.png" title="Shredder Heavy Quad Autocannon Tank" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0304_icon.png" title="Mawler Heavy Autocannon Tank" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDCL0301_icon.png" title="Barrager Mobile Missile Battery" width="64px" /></a></td>
     </tr>
 </table>
 </td>
