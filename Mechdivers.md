@@ -386,10 +386,10 @@ Coming soon
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0001_icon.png" title="Queen (Armored Command Unit)" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0105_icon.png" title="Queen Baby Engineer" width="64px" /></a></td>
         <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0101_icon.png" title="Acid Spitter Light Assault Bug" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0106_icon.png" title="Pouncer Light Jump Bug" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0103_icon.png" title="Antaros Plasma Artillery Bug" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0103_icon.png" title="Scavenger Light Melee Scout Bug" width="64px" /></a></td>
-        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tea0107_icon.png" title="Acid Spewer Assault Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0106_icon.png" title="Pouncer Light Jump Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0103_icon.png" title="Antaros Plasma Artillery Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0103_icon.png" title="Scavenger Light Melee Scout Bug" width="64px" /></a></td>
+        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/tel0107_icon.png" title="Acid Spewer Assault Bug" width="64px" /></a></td>
     </tr>
 </table>
 </td>
