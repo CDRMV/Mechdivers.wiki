@@ -236,6 +236,7 @@ Coming soon
 <tr>
        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0303_icon.png" title="Stringray Groundattack Fighter" width="64px" /></a></td>
        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0306_icon.png" title="Leviathan Super Heavy Air Ship" width="64px" /></a></td>
+       <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAA0400_icon.png" title="Overship" width="64px" /></a></td>
     </tr>
 <tr>
        <td><a href=""><img src="/CDRMV/Mechdivers/blob/main/documentation/wiki/icons/units/CSKMDAL0300_icon.png" title="Gatekeeper Assault Tripod" width="64px" /></a></td>
